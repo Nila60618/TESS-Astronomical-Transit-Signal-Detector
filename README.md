@@ -71,11 +71,17 @@ A qualifying event is reported when the signal returns above the threshold after
 Simulation Results
 
 Parameter| Result
+
 Processed samples| 16,171
+
 Digital threshold| 1898
+
 Minimum event duration| 30 samples
+
 Qualifying intervals detected| 1
+
 Event start index| 12,726
+
 Event duration| 30 samples
 
 At 120-second cadence, the detected interval corresponds to approximately one hour.

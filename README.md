@@ -114,16 +114,4 @@ This is my first small step towards building computational and electronic system
 
 I'm still learning and exploring this field. Suggestions, feedback and constructive criticism are always welcome! 🩷
 
-## Project Results
 
-### Detrended TESS Light Curve
-![detrended Light Curve](results/detrended_light_curve.png)
-
-### Phase-Folded Light Curve
-![phase-folded Light Curve](results/phase-folded_graph.png)
-
-### Verilog Detector and Simulation
-![Verilog Simulation](results/verilog code and simulation.png.png)
-
-### Yosys Synthesis
-![Yosys Synthesis](results/yosys synthesis.png.png)

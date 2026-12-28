@@ -53,6 +53,8 @@ The MATLAB preprocessing stage includes:
 - 12-bit signal quantization
 
 The processed signal is compared against a digital threshold corresponding to a brightness level 150 ppm below the normalized baseline.
+<img width="1920" height="1080" alt="detrended light curve" src="https://github.com/user-attachments/assets/5e159c57-c48a-4084-b066-d00acc1024b1" />
+<img width="1920" height="1080" alt="phase-folded graph" src="https://github.com/user-attachments/assets/27ffd049-21e7-43e6-a176-8be7521d8975" />
 
 Verilog Implementation
 
@@ -96,6 +98,7 @@ Yosys successfully synthesized the RTL design.
 - Synthesis status: Completed without errors.
 
 These are generic synthesis cells, not FPGA LUT counts or physical area measurements.
+<img width="1920" height="1080" alt="yosys synthesis png" src="https://github.com/user-attachments/assets/ca2ac1de-d82e-48af-b5c1-4e5bc2c877f0" />
 
 Project Limitations
 

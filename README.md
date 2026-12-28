@@ -2,6 +2,7 @@ TESS Astronomical Transit Signal Detector
 
 An FPGA-Oriented Astronomical Signal Processing Project
 
+---
 
 Overview
 
